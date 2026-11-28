@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+.venv/
+venv/
+
+# Banco de dados local (gerado automaticamente por database.py)
+sgcom-sistema/sgcom.db
+
+# Backups em branco e arquivos temporários do Microsoft Office
+*_original.docx
+*_ORIGINAL.docx
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# Sistema Operacional
+.DS_Store
+Thumbs.db
+desktop.ini

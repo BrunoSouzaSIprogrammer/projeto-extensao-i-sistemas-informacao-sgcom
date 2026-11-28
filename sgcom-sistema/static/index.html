@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SGCom - Sistema de Gestão Comunitária | Projeto de Extensão I</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-layout">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo-icon">🌐</div>
+                <div class="logo-text">
+                    <h2>SGCom</h2>
+                    <span>Gestão Comunitária</span>
+                </div>
+            </div>
+
+            <div class="academic-badge">
+                <span class="badge-tag">Extensão Universitária</span>
+                <p><strong>Sistemas de Informação</strong></p>
+                <small>Contexto à Comunidade</small>
+            </div>
+
+            <nav class="nav-menu">
+                <button class="nav-item active" data-tab="tab-dashboard">
+                    <span class="nav-icon">📊</span> Painel & Metas ODS
+                </button>
+                <button class="nav-item" data-tab="tab-beneficiarios">
+                    <span class="nav-icon">👥</span> Famílias Assistidas
+                </button>
+                <button class="nav-item" data-tab="tab-oficinas">
+                    <span class="nav-icon">🎓</span> Oficinas de Inclusão
+                </button>
+                <button class="nav-item" data-tab="tab-doacoes">
+                    <span class="nav-icon">📦</span> Donativos & Estoque
+                </button>
+                <button class="nav-item" data-tab="tab-academico">
+                    <span class="nav-icon">📜</span> Portfólio & PDCA
+                </button>
+            </nav>
+
+            <div class="sidebar-footer">
+                <div class="partner-info">
+                    <small>Instituição Parceira:</small>
+                    <strong>Assoc. Comunitária Esperança e Vida</strong>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Top Header -->
+            <header class="top-header">
+                <div class="header-titles">
+                    <h1 id="page-title">Painel de Controle & Metas Globais</h1>
+                    <p id="page-subtitle">Acompanhamento de impacto socioeconômico e alinhamento com a Agenda 2030 da ONU</p>
+                </div>
+                <div class="header-actions">
+                    <span class="status-indicator online">● Sistema Operacional Local</span>
+                    <button class="btn btn-outline" onclick="window.print()">🖨️ Imprimir Relatório</button>
+                </div>
+            </header>
+
+            <!-- Tab 1: Dashboard -->
+            <section id="tab-dashboard" class="tab-content active">
+                <div class="stats-grid">
+                    <div class="stat-card blue">
+                        <div class="stat-icon">👨‍👩‍👧‍👦</div>
+                        <div class="stat-data">
+                            <span class="stat-label">Famílias Cadastradas</span>
+                            <h3 id="stat-beneficiarios">242</h3>
+                            <small class="stat-trend positive">↑ 100% registros digitalizados</small>
+                        </div>
+                    </div>
+                    <div class="stat-card green">
+                        <div class="stat-icon">🎓</div>
+                        <div class="stat-data">
+                            <span class="stat-label">Cidadãos Capacitados</span>
+                            <h3 id="stat-capacitados">38</h3>
+                            <small class="stat-trend positive">92,6% assiduidade global</small>
+                        </div>
+                    </div>
+                    <div class="stat-card purple">
+                        <div class="stat-icon">📦</div>
+                        <div class="stat-data">
+                            <span class="stat-label">Itens de Doação em Estoque</span>
+                            <h3 id="stat-doacoes">315</h3>
+                            <small class="stat-trend neutral">Controle sem duplicidades</small>
+                        </div>
+                    </div>
+                    <div class="stat-card orange">
+                        <div class="stat-icon">⚡</div>
+                        <div class="stat-data">
+                            <span class="stat-label">Tempo Médio de Busca</span>
+                            <h3>&lt; 30 seg</h3>
+                            <small class="stat-trend positive">↓ 96% de redução de tempo</small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ODS Cards -->
+                <div class="section-title">
+                    <h2>Alinhamento Estratégico com os Objetivos de Desenvolvimento Sustentável (ODS)</h2>
+                    <p>Contribuição direta das atividades extensionistas aos compromissos da Organização das Nações Unidas</p>
+                </div>
+
+                <div class="ods-grid">
+                    <div class="ods-card ods-4">
+                        <div class="ods-header">
+                            <span class="ods-num">ODS 4</span>
+                            <h4>Educação de Qualidade</h4>
+                        </div>
+                        <p class="ods-meta"><strong>Meta 4.4:</strong> Aumentar substancialmente o número de jovens e adultos com competências técnicas e profissionais para emprego e empreendedorismo.</p>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar" style="width: 100%;"></div>
+                        </div>
+                        <div class="ods-metrics">
+                            <span><strong>60h</strong> de aulas ministradas</span>
+                            <span><strong>38</strong> formandos certificados</span>
+                        </div>
+                    </div>
+
+                    <div class="ods-card ods-8">
+                        <div class="ods-header">
+                            <span class="ods-num">ODS 8</span>
+                            <h4>Trabalho Decente</h4>
+                        </div>
+                        <p class="ods-meta"><strong>Meta 8.5:</strong> Emprego pleno, produtivo e trabalho decente para jovens e adultos, reduzindo barreiras de inserção mercadológica.</p>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar" style="width: 85%;"></div>
+                        </div>
+                        <div class="ods-metrics">
+                            <span><strong>18</strong> currículos profissionais prontos</span>
+                            <span><strong>5</strong> entrevistas agendadas</span>
+                        </div>
+                    </div>
+
+                    <div class="ods-card ods-10">
+                        <div class="ods-header">
+                            <span class="ods-num">ODS 10</span>
+                            <h4>Redução das Desigualdades</h4>
+                        </div>
+                        <p class="ods-meta"><strong>Meta 10.2:</strong> Empoderar e promover a inclusão social, econômica e política de todos, diminuindo a exclusão sociodigital.</p>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar" style="width: 95%;"></div>
+                        </div>
+                        <div class="ods-metrics">
+                            <span><strong>100%</strong> idosos autônomos na web</span>
+                            <span><strong>72%</strong> ganho em agilidade social</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tab 2: Beneficiarios -->
+            <section id="tab-beneficiarios" class="tab-content">
+                <div class="table-controls">
+                    <div class="search-box">
+                        <input type="text" id="input-search-beneficiario" placeholder="🔍 Buscar por nome, CPF ou bairro..." onkeyup="filtrarBeneficiarios()">
+                    </div>
+                    <button class="btn btn-primary" onclick="abrirModalBeneficiario()">+ Novo Beneficiário</button>
+                </div>
+
+                <div class="table-container">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Nome Completo</th>
+                                <th>CPF</th>
+                                <th>Telefone</th>
+                                <th>Bairro</th>
+                                <th>Renda Familiar</th>
+                                <th>Vulnerabilidade</th>
+                                <th>Ações</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tabela-beneficiarios-body">
+                            <!-- Inserido dinamicamente via JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Tab 3: Oficinas -->
+            <section id="tab-oficinas" class="tab-content">
+                <div class="table-controls">
+                    <div class="table-desc">
+                        <h3>Turmas de Capacitação em Letramento Digital</h3>
+                        <p>Atividades formativas integradas ao Programa de Contexto à Comunidade</p>
+                    </div>
+                    <button class="btn btn-primary" onclick="abrirModalOficina()">+ Nova Oficina</button>
+                </div>
+
+                <div class="oficinas-grid" id="grid-oficinas">
+                    <!-- Preenchido via JavaScript -->
+                </div>
+            </section>
+
+            <!-- Tab 4: Doações -->
+            <section id="tab-doacoes" class="tab-content">
+                <div class="table-controls">
+                    <div class="table-desc">
+                        <h3>Gestão de Donativos e Controle de Estoque</h3>
+                        <p>Rastreabilidade de entradas e distribuição justa para as famílias atendidas</p>
+                    </div>
+                    <button class="btn btn-primary" onclick="abrirModalDoacao()">+ Registrar Doação</button>
+                </div>
+
+                <div class="table-container">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Item / Donativo</th>
+                                <th>Categoria</th>
+                                <th>Quantidade</th>
+                                <th>Unidade</th>
+                                <th>Origem / Doador</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tabela-doacoes-body">
+                            <!-- Preenchido via JavaScript -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Tab 5: Academico & Portfolio -->
+            <section id="tab-academico" class="tab-content">
+                <div class="academic-sheet">
+                    <h2>Ficha de Alinhamento Acadêmico e Extensionista</h2>
+                    <div class="sheet-grid">
+                        <div class="sheet-box">
+                            <h4>Componente Curricular</h4>
+                            <p><strong>Projeto de Extensão I - Sistemas de Informação</strong></p>
+                            <p>Curso: Bacharelado em Sistemas de Informação (Anhanguera / Cogna)</p>
+                            <p>Regulamentação: Resolução CNE/CES nº 7/2018</p>
+                        </div>
+                        <div class="sheet-box">
+                            <h4>Competências Desenvolvidas</h4>
+                            <ul>
+                                <li><strong>I:</strong> Prospectar, elaborar e avaliar soluções de TI para sistemas de informação;</li>
+                                <li><strong>II:</strong> Mapear e analisar contextos sociais e organizacionais;</li>
+                                <li><strong>III:</strong> Especificar, projetar e implementar soluções de TI para sistemas de informação.</li>
+                            </ul>
+                        </div>
+                        <div class="sheet-box">
+                            <h4>Disciplinas Articuladas</h4>
+                            <ul>
+                                <li>Algoritmos e Estruturas de Dados</li>
+                                <li>Fundamentos de Sistemas de Informação</li>
+                                <li>Concepção e Modelagem de Sistemas de Informação</li>
+                                <li>Teoria Geral de Sistemas e Pensamento Sistêmico</li>
+                                <li>Probabilidade e Estatística Aplicada</li>
+                            </ul>
+                        </div>
+                        <div class="sheet-box">
+                            <h4>Soft Skills (Socioemocionais)</h4>
+                            <ul>
+                                <li>Criatividade e Inovação Pedagógica</li>
+                                <li>Comunicação Interpessoal Não-Violenta e Empatia</li>
+                                <li>Planejamento Estratégico e Organização Ágil</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-callout">
+                        <h3>Pronto para Apresentação em Portfólio e GitHub</h3>
+                        <p>Este sistema, juntamente com o <strong>Relatório Final</strong>, o <strong>Template PDCA</strong>, a <strong>Carta de Apresentação</strong> e o <strong>Documento Completo em PDF</strong>, constitui o acervo probatório e técnico exigido para a integralização curricular e destaque profissional.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Modals -->
+    <div id="modal-beneficiario" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Cadastrar Família / Beneficiário</h3>
+                <span class="close-modal" onclick="fecharModais()">&times;</span>
+            </div>
+            <form id="form-beneficiario" onsubmit="salvarBeneficiario(event)">
+                <div class="form-group">
+                    <label>Nome Completo *</label>
+                    <input type="text" id="b-nome" required>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>CPF *</label>
+                        <input type="text" id="b-cpf" placeholder="000.000.000-00" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Telefone / WhatsApp</label>
+                        <input type="text" id="b-telefone" placeholder="(11) 90000-0000">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Endereço</label>
+                        <input type="text" id="b-endereco" placeholder="Rua, número">
+                    </div>
+                    <div class="form-group">
+                        <label>Bairro</label>
+                        <input type="text" id="b-bairro" value="Bairro Esperança">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Renda Familiar Total (R$)</label>
+                        <input type="number" id="b-renda" step="50" value="1412.00">
+                    </div>
+                    <div class="form-group">
+                        <label>Membros da Família</label>
+                        <input type="number" id="b-membros" min="1" value="3">
+                    </div>
+                    <div class="form-group">
+                        <label>Grau de Vulnerabilidade</label>
+                        <select id="b-vulnerabilidade">
+                            <option value="Alta">Alta</option>
+                            <option value="Média" selected>Média</option>
+                            <option value="Baixa">Baixa</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-outline" onclick="fecharModais()">Cancelar</button>
+                    <button type="submit" class="btn btn-primary">Salvar no Banco de Dados</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal Doação -->
+    <div id="modal-doacao" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Registrar Entrada de Doação</h3>
+                <span class="close-modal" onclick="fecharModais()">&times;</span>
+            </div>
+            <form id="form-doacao" onsubmit="salvarDoacao(event)">
+                <div class="form-group">
+                    <label>Item / Donativo *</label>
+                    <input type="text" id="d-item" placeholder="Ex: Cestas Básicas, Roupas, Leite" required>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Categoria</label>
+                        <select id="d-categoria">
+                            <option value="Alimentos">Alimentos</option>
+                            <option value="Higiene">Higiene</option>
+                            <option value="Vestuário">Vestuário</option>
+                            <option value="Equipamentos">Equipamentos</option>
+                            <option value="Educação">Educação</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Quantidade</label>
+                        <input type="number" id="d-quantidade" min="1" value="10" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Unidade</label>
+                        <input type="text" id="d-unidade" value="unidades">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Origem / Doador</label>
+                    <input type="text" id="d-doador" placeholder="Ex: Campanha Solidária, Empresa X">
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-outline" onclick="fecharModais()">Cancelar</button>
+                    <button type="submit" class="btn btn-primary">Registrar no Estoque</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
+
